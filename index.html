@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김민수 - 소프트웨어 개발자</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">김민수</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 섹션 -->
+    <main>
+        <!-- 홈 섹션 -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-greeting">안녕하세요, 제 이름은</p>
+                    <h1 class="hero-name">김민수</h1>
+                    <h2 class="hero-title">소프트웨어 개발자</h2>
+                    <p class="hero-description">
+                        사용자에게 가치 있는 서비스를 제공하고 싶은 개발자입니다. 
+                        빠르게 변화하는 IT 업계에서 새로운 기술을 학습하고 적용하는 것에 큰 흥미를 느끼며, 
+                        특히 사용자 경험을 개선하는 기술적 솔루션을 찾는 것을 좋아합니다.
+                    </p>
+                    <div class="hero-links">
+                        <a href="mailto:minsu.kim@email.com" class="email-link">
+                            <span>minsu.kim@email.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 소개 섹션 -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">01.</span>
+                    About Me
+                </h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            안녕하세요! 저는 사용자에게 가치 있는 서비스를 제공하고 싶은 소프트웨어 개발자입니다. 
+                            대학에서 컴퓨터공학을 전공하며 프로그래밍의 기초를 다졌고, 
+                            졸업 후 2년간 스타트업에서 웹 개발 업무를 담당했습니다.
+                        </p>
+                        <p>
+                            빠르게 변화하는 IT 업계에서 새로운 기술을 학습하고 적용하는 것에 큰 흥미를 느끼며, 
+                            특히 사용자 경험을 개선하는 기술적 솔루션을 찾는 것을 좋아합니다.
+                        </p>
+                        <p>
+                            현재 제가 사용하는 기술 스택은 다음과 같습니다:
+                        </p>
+                        <div class="skills-list">
+                            <ul>
+                                <li>JavaScript (ES6+)</li>
+                                <li>React</li>
+                                <li>React Native</li>
+                                <li>Node.js</li>
+                            </ul>
+                            <ul>
+                                <li>Python</li>
+                                <li>HTML & CSS</li>
+                                <li>Git</li>
+                                <li>TypeScript</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-wrapper">
+                            <img src="P.png" alt="김민수 프로필 사진" class="profile-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 경험 섹션 -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">02.</span>
+                    Where I've Worked
+                </h2>
+                <div class="experience-content">
+                    <div class="experience-tabs">
+                        <button class="tab-button active" data-tab="startup">스타트업</button>
+                        <button class="tab-button" data-tab="hackathon">해커톤</button>
+                        <button class="tab-button" data-tab="mentoring">멘토링</button>
+                    </div>
+                    <div class="experience-details">
+                        <div class="tab-content active" id="startup">
+                            <h3>웹 개발자 <span class="company">@ 스타트업</span></h3>
+                            <p class="duration">2022 - 2024</p>
+                            <ul>
+                                <li>React와 Node.js를 사용한 풀스택 웹 애플리케이션 개발</li>
+                                <li>사용자 경험 개선을 위한 프론트엔드 최적화 작업</li>
+                                <li>RESTful API 설계 및 구현</li>
+                                <li>Git을 활용한 버전 관리 및 협업 프로세스 구축</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="hackathon">
+                            <h3>팀장 <span class="company">@ 교내 해커톤</span></h3>
+                            <p class="duration">대학교 3학년</p>
+                            <ul>
+                                <li>5명의 팀원과 함께 48시간 동안 "지역 상권 활성화 앱" 개발</li>
+                                <li>React Native를 사용한 모바일 앱 프론트엔드 구현</li>
+                                <li>백엔드 API 설계부터 프론트엔드 구현까지 전 과정 참여</li>
+                                <li>팀원들의 역량을 파악하고 업무를 효율적으로 분배하는 리더십 발휘</li>
+                                <li>우수상 수상</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="mentoring">
+                            <h3>멘토 <span class="company">@ 컴퓨터공학과 학회</span></h3>
+                            <p class="duration">대학교 4년간</p>
+                            <ul>
+                                <li>후배들에게 프로그래밍 기초부터 고급 개념까지 체계적으로 가르침</li>
+                                <li>복잡한 알고리즘과 자료구조 개념을 쉽게 설명하는 능력 개발</li>
+                                <li>코드 리뷰를 통한 실무 경험 공유</li>
+                                <li>프로젝트 기획부터 구현까지 전 과정 멘토링</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로젝트 섹션 -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">03.</span>
+                    Some Things I've Built
+                </h2>
+                <div class="projects-grid">
+                    <div class="project-item">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>지역 상권 활성화 앱</h3>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                교내 해커톤에서 우수상을 수상한 React Native 모바일 앱입니다. 
+                                지역 상권 활성화를 위한 플랫폼으로, 사용자와 상점 주인을 연결하는 서비스를 제공합니다.
+                            </p>
+                            <ul class="project-tech">
+                                <li>React Native</li>
+                                <li>Node.js</li>
+                                <li>MongoDB</li>
+                                <li>Express</li>
+                            </ul>
+                        </div>
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-item reverse">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>개인 포트폴리오 웹사이트</h3>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                반응형 디자인과 부드러운 애니메이션을 적용한 개인 포트폴리오 웹사이트입니다. 
+                                HTML, CSS, JavaScript만을 사용하여 제작되었습니다.
+                            </p>
+                            <ul class="project-tech">
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>JavaScript</li>
+                                <li>Responsive Design</li>
+                            </ul>
+                        </div>
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-item">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>할 일 관리 웹앱</h3>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                React를 사용하여 개발한 할 일 관리 웹애플리케이션입니다. 
+                                드래그 앤 드롭 기능과 실시간 동기화를 지원합니다.
+                            </p>
+                            <ul class="project-tech">
+                                <li>React</li>
+                                <li>Redux</li>
+                                <li>Firebase</li>
+                                <li>Material-UI</li>
+                            </ul>
+                        </div>
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 연락처 섹션 -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">04.</span>
+                    What's Next?
+                </h2>
+                <div class="contact-content">
+                    <h3>Get In Touch</h3>
+                    <p>
+                        혁신적인 기술력과 우수한 개발 문화로 업계에서 인정받는 귀사에서 
+                        저의 기술적 역량을 더욱 발전시키고 의미 있는 프로젝트에 기여하고 싶습니다. 
+                        함께 일할 기회가 있다면 언제든 연락주세요!
+                    </p>
+                    <a href="mailto:minsu.kim@email.com" class="contact-button">
+                        Say Hello
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="social-links">
+                    <a href="https://github.com/minsukim" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/minsukim" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:minsu.kim@email.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <p>Built by 김민수</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
